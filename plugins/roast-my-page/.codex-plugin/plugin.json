@@ -1,0 +1,35 @@
+{
+  "name": "roast-my-page",
+  "version": "0.1.0",
+  "description": "Roasts a landing or sales page: short, specific, funny lines about what the page gets wrong, each with a concrete fix and rewritten copy, plus a fix-these-three-first list and a block you can post. Gentle mode gives the same findings without the jokes.",
+  "author": {
+    "name": "Benjamin Hübner",
+    "url": "https://imdominator.com"
+  },
+  "homepage": "https://imdominator.com",
+  "license": "MIT",
+  "keywords": [
+    "landing-page",
+    "sales-page",
+    "copywriting",
+    "conversion",
+    "review",
+    "roast",
+    "marketing",
+    "feedback"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Roast My Page",
+    "shortDescription": "A funny, specific roast of your landing page, with fixes.",
+    "longDescription": "Takes one landing or sales page as a URL, pasted text, HTML file or screenshot and returns roast lines tied to exact quotes from the page, a concrete fix and rewritten copy under each, the three fixes to make first and a plain-text block to post. No scores, no invented facts, and a gentle mode without the jokes.",
+    "developerName": "Benjamin Hübner",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive"
+    ],
+    "defaultPrompt": [
+      "Roast my page: https://example.com"
+    ]
+  }
+}

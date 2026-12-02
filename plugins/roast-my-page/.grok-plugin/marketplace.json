@@ -1,0 +1,15 @@
+{
+  "name": "roast-my-page-local",
+  "description": "Self-contained marketplace so the unzipped plugin folder can be installed directly in Grok Build.",
+  "owner": {
+    "name": "Benjamin Hübner",
+    "url": "https://imdominator.com"
+  },
+  "plugins": [
+    {
+      "name": "roast-my-page",
+      "description": "Roasts a landing or sales page: short, specific, funny lines about what the page gets wrong, each with a concrete fix and rewritten copy, plus a fix-these-three-first list and a block you can post. Gentle mode gives the same findings without the jokes.",
+      "source": "./"
+    }
+  ]
+}

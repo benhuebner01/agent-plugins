@@ -1,0 +1,15 @@
+{
+  "name": "launch-my-repo-local",
+  "description": "Self-contained marketplace so the unzipped plugin folder can be installed directly in Grok Build.",
+  "owner": {
+    "name": "Benjamin Hübner",
+    "url": "https://imdominator.com"
+  },
+  "plugins": [
+    {
+      "name": "launch-my-repo",
+      "description": "Reads your code repository and writes launch material from what is actually in it: a positioning line, landing page copy, a Show HN title and comment outline, and a Product Hunt listing. Every claim traces back to a file in the repo; missing facts are asked for, never invented.",
+      "source": "./"
+    }
+  ]
+}

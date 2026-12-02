@@ -1,0 +1,16 @@
+{
+  "name": "roast-my-page-local",
+  "owner": {
+    "name": "Benjamin Hübner",
+    "url": "https://imdominator.com"
+  },
+  "metadata": {
+    "description": "Self-contained marketplace so the unzipped plugin folder can be installed directly in Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "roast-my-page",
+      "source": "./"
+    }
+  ]
+}

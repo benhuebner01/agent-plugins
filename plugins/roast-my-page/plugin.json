@@ -1,0 +1,12 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "roast-my-page",
+  "version": "0.1.0",
+  "description": "Roasts a landing or sales page: short, specific, funny lines about what the page gets wrong, each with a concrete fix and rewritten copy, plus a fix-these-three-first list and a block you can post. Gentle mode gives the same findings without the jokes.",
+  "author": {
+    "name": "Benjamin Hübner",
+    "url": "https://imdominator.com"
+  },
+  "homepage": "https://imdominator.com",
+  "license": "MIT"
+}

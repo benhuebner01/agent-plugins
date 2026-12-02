@@ -1,0 +1,23 @@
+{
+  "name": "launch-my-repo",
+  "version": "0.1.0",
+  "description": "Reads your code repository and writes launch material from what is actually in it: a positioning line, landing page copy, a Show HN title and comment outline, and a Product Hunt listing. Every claim traces back to a file in the repo; missing facts are asked for, never invented.",
+  "author": {
+    "name": "Benjamin Hübner",
+    "url": "https://imdominator.com"
+  },
+  "homepage": "https://imdominator.com",
+  "license": "MIT",
+  "keywords": [
+    "launch",
+    "marketing",
+    "landing-page",
+    "show-hn",
+    "hacker-news",
+    "product-hunt",
+    "positioning",
+    "copywriting",
+    "open-source",
+    "side-project"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "launch-my-repo-local",
+  "owner": {
+    "name": "Benjamin Hübner",
+    "url": "https://imdominator.com"
+  },
+  "metadata": {
+    "description": "Self-contained marketplace so the unzipped plugin folder can be installed directly in Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "launch-my-repo",
+      "source": "./"
+    }
+  ]
+}
