@@ -7,6 +7,11 @@
     "url": "https://imdominator.com"
   },
   "homepage": "https://imdominator.com",
+  "repository": "https://github.com/benhuebner01/agent-plugins",
+  "documentationUrl": "https://github.com/benhuebner01/agent-plugins/blob/main/plugins/launch-my-repo/README.md",
+  "supportUrl": "https://github.com/benhuebner01/agent-plugins/issues",
+  "privacyPolicyUrl": "https://github.com/benhuebner01/agent-plugins/blob/main/plugins/launch-my-repo/PRIVACY.md",
+  "termsOfServiceUrl": "https://github.com/benhuebner01/agent-plugins/blob/main/plugins/launch-my-repo/LICENSE",
   "license": "MIT",
   "keywords": [
     "launch",
