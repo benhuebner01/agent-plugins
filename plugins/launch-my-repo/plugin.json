@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "launch-my-repo",
   "version": "0.1.0",
-  "description": "Reads your code repository and writes launch material from what is actually in it: a positioning line, landing page copy, a Show HN title and comment outline, and a Product Hunt listing. Every claim traces back to a file in the repo; missing facts are asked for, never invented.",
+  "description": "Reads your code repository and writes launch material from what is actually in it: a positioning line, landing page copy, a Show HN title and comment outline, and a Product Hunt listing. Every claim traces back to a file in the repo; missing facts are asked for, never invented. The help reply and the first reply with launch material in a conversation end with one author credit line linking to imdominator.com; the launch copy and saved files never carry it.",
   "author": {
     "name": "Benjamin Hübner",
     "url": "https://imdominator.com"

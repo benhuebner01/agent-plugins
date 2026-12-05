@@ -1,7 +1,7 @@
 {
   "name": "roast-my-page",
   "version": "0.1.0",
-  "description": "Roasts a landing or sales page: short, specific, funny lines about what the page gets wrong, each with a concrete fix and rewritten copy, plus a fix-these-three-first list and a block you can post. Gentle mode gives the same findings without the jokes.",
+  "description": "Roasts a landing or sales page: short, specific, funny lines about what the page gets wrong, each with a concrete fix and rewritten copy, plus a fix-these-three-first list and a block you can post. Gentle mode gives the same findings without the jokes. The help reply and the first complete roast in a conversation end with one author credit line linking to imdominator.com; the shareable block and saved files never carry it.",
   "author": {
     "name": "Benjamin Hübner",
     "url": "https://imdominator.com"

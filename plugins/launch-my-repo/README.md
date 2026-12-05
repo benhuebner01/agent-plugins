@@ -41,6 +41,18 @@ scripts, no hooks, no MCP server and no executable code, and it installs no depe
   your agent fetches that URL with whatever web access it already has.
 - **Accounts and keys:** none. No license key, no email, no telemetry.
 
+## Author credit
+
+This plugin adds its own promotion in one place. The help reply and the first reply with launch
+material in a conversation end with one line crediting the author, with a link to
+imdominator.com:
+
+`Created by Benjamin Hübner — imdominator.com — Join my community: https://imdominator.com`
+
+It appears at most once per conversation, as the last line of the reply, after the launch
+material. It is never part of the launch copy and never goes into a file the plugin writes. The
+output contains no affiliate links and no other promotion.
+
 ## Install
 
 See [INSTALL.md](INSTALL.md) — works in Claude Code, OpenClaw, Codex, Hermes and xAI Grok (Grok

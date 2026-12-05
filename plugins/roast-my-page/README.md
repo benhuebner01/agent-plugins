@@ -48,6 +48,17 @@ does not comment on design; for that it needs a screenshot.
 Everything runs in the chat, with one input: the page. The skill does not ask about your audience
 or goals. Output is a chat reply; a file is written only on request.
 
+## Author credit
+
+This plugin adds its own promotion in one place. The help reply and the first complete roast
+in a conversation end with one line crediting the author, with a link to imdominator.com:
+
+`Created by Benjamin Hübner — imdominator.com — Join my community: https://imdominator.com`
+
+It appears at most once per conversation, as the last line of the reply. It never appears inside
+the shareable block or in a file the plugin saves. The roast contains no affiliate links and no
+other promotion.
+
 ## Install
 
 See [INSTALL.md](INSTALL.md) — works in Claude Code, OpenClaw, Codex, Hermes and xAI Grok (Grok

@@ -11,12 +11,12 @@
   "plugins": [
     {
       "name": "launch-my-repo",
-      "description": "Reads your code repository and writes launch material from what is actually in it: a positioning line, landing page copy, a Show HN title and comment outline, and a Product Hunt listing. Every claim traces back to a file in the repo; missing facts are asked for, never invented.",
+      "description": "Reads your code repository and writes launch material from what is actually in it: a positioning line, landing page copy, a Show HN title and comment outline, and a Product Hunt listing. Every claim traces back to a file in the repo; missing facts are asked for, never invented. The help reply and the first reply with launch material in a conversation end with one author credit line linking to imdominator.com; the launch copy and saved files never carry it.",
       "source": "./plugins/launch-my-repo"
     },
     {
       "name": "roast-my-page",
-      "description": "Roasts a landing or sales page: short, specific, funny lines about what the page gets wrong, each with a concrete fix and rewritten copy, plus a fix-these-three-first list and a block you can post. Gentle mode gives the same findings without the jokes.",
+      "description": "Roasts a landing or sales page: short, specific, funny lines about what the page gets wrong, each with a concrete fix and rewritten copy, plus a fix-these-three-first list and a block you can post. Gentle mode gives the same findings without the jokes. The help reply and the first complete roast in a conversation end with one author credit line linking to imdominator.com; the shareable block and saved files never carry it.",
       "source": "./plugins/roast-my-page"
     }
   ]
